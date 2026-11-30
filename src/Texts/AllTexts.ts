@@ -403,7 +403,7 @@ const allTexts = {
     aboutMeText:
       "More than <b>6 months of experience</b>, implementing web applications with <b>TypeScript</b> and <b>React</b>. I completed a <b>three-month internship</b> and <b>three months</b> of paid employment as a junior front-end developer at Dadepardas, a company working in fields such as data analysis, AI, hosting, and supporting government and private-sector systems. <br>Apart from that and projects in this portfolio, my prior interest in building cool wordpress plugins led me to explore HTML, CSS, and JavaScript more deeply than other skill sets.",
     aboutMeSecondText:
-      "Certified as B2 (Upper Intermediate) according to the EF SET Certificate.",
+      "Certified as B2 (Upper Intermediate) in English according to the EF SET Certificate.",
     aboutMeH2Text: "About Me",
     resumeDownloadText: "Certification",
 
@@ -441,7 +441,6 @@ const allTexts = {
           "Taking part as a front-end developer and collaborating with back-end developers", 
           "Developing a multilingual website, managing language changes through Redux state management.", 
           "Add, remove and editing advertisements. ", 
-          "Multi-step registration process. Implementing management panel for admin to authorize registration for individuals. ", 
         ], 
         userLink: "#", 
         imageSrc: "/simob.jpeg", 
@@ -468,7 +467,7 @@ const allTexts = {
           "Handle get, post, patch, delete apis",
           "Validate email by sending email verfication code",
         ],
-        userLink: "https://farshadarbab2024.github.io/",
+        userLink: "#",
         githubLink: "https://github.com/farshadarbab2024/torob-pricing-robot/",
         imageSrc: "/torob pricing robot.png",
         imageAlt: "torob pricing robot website",
